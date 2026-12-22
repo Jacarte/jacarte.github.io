@@ -6,7 +6,7 @@ description: >
   Javier Cabrera personal web page
 profile:
   align: right
-  image: prof_pic2.jpg
+  image: p9.jpeg
   address: >
     <p>Radmansgatan 40</p>
     <p>Stockholm, Sweden</p>

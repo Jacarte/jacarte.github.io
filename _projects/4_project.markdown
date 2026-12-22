@@ -1,13 +1,13 @@
 ---
 layout: page
-title: WAFL
-description: > 
-    Using AFL and SWAM to build a fuzzer for WebAssembly code.
+title: maestrom
+description: >
+   UI orchestrarion framework
 
-img: 
+img:
 importance: 1
-redirect: https://github.com/KTH/slumps/tree/master/wasm-fuzzer
-github: https://github.com/KTH/slumps/tree/master/wasm-fuzzer
-github_stars: 40
+redirect: https://github.com/maelstrom-co/maelstrom
+github: https://github.com/maelstrom-co/maelstrom
+github_stars: 18
 ---
 
